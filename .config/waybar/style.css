@@ -1,0 +1,59 @@
+* {
+    font-family: "Choco cooky", "JetBrainsMono Nerd Font", "Font Awesome 6 Free", sans-serif;
+    font-size: 12px;          /* was 13px */
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(30, 30, 46, 0);
+    color: #cdd6f4;
+}
+
+#workspaces button {
+    padding: 0 6px;           /* was 8px */
+    background: transparent;
+    color: #6c7086;
+}
+
+#workspaces button.active {
+    color: #89b4fa;
+    border-bottom: 2px solid #89b4fa;
+}
+
+#workspaces button:hover {
+    background: rgba(69, 71, 90, 0.5);
+    color: #cdd6f4;
+}
+
+#window {
+    padding: 0 8px;
+    color: #cdd6f4;
+}
+
+#network,
+#tray,
+#pulseaudio,
+#power-profiles-daemon,
+#memory,
+#cpu,
+#backlight,
+#clock {
+    padding: 0 6px;           /* was 10px */
+    margin: 0 1px;
+    background: transparent;
+    color: #cdd6f4;
+}
+
+#network.disconnected {
+    color: #f38ba8;
+}
+
+#pulseaudio.muted {
+    color: #f38ba8;
+}
+
+#clock {
+    font-weight: bold;
+}

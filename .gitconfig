@@ -1,0 +1,13 @@
+[user]
+	name = tabrexs
+	email = t4br3xs1993@gmail.com
+[init]
+	defaultBranch = main
+[color]
+	ui = auto
+[pull]
+	rebase = false
+[core]
+	editor = nvim
+[credential]
+	helper = store

@@ -1,0 +1,29 @@
+# Sensitive / temporary files
+*.log
+*.cache
+*~
+.cache/
+Cache/
+Crash Reports/
+Code Cache/
+GPUCache/
+Singleton*
+*.db
+*.sqlite
+*.sqlite3
+
+# Browser data (usually large and not needed)
+.config/google-chrome/
+.config/chromium/
+.config/BraveSoftware/
+.config/mozilla/
+.config/firefox/
+
+# Large or unnecessary folders
+.config/Code/Cache/
+.config/Code/CachedData/
+.config/Code/GPUCache/
+.config/Code/Service Worker/
+.config/discord/
+.config/Slack/
+.config/spotify/
